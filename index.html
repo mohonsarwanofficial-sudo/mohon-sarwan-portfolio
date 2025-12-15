@@ -1,0 +1,181 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MD Mohon Sarwan | Aviation & Pilot Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+:root{
+  --accent:#0d6efd;
+  --accent2:#6610f2;
+}
+body{
+  font-family:Poppins,sans-serif;
+  background:linear-gradient(180deg,#f8fafc,#eef2ff);
+  color:#1f2937
+}
+html{scroll-behavior:smooth}
+.reveal{opacity:0;transform:translateY(40px);transition:.8s ease}
+.reveal.active{opacity:1;transform:none}
+.card{transition:.35s}
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 20px 40px rgba(0,0,0,.12)
+}
+.icon{transition:.3s}
+.icon:hover{transform:scale(1.25);color:var(--accent)}
+.badge{
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  color:white
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<header class="sticky top-0 bg-white/90 backdrop-blur border-b z-40">
+<div class="max-w-6xl mx-auto px-4 h-14 flex justify-between items-center">
+<span class="font-semibold text-sm">
+MD <span class="text-blue-600">MOHON SARWAN</span>
+</span>
+<nav class="hidden md:flex gap-6 text-xs font-medium">
+<a href="#education">Education</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#travel">Travel</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-16 space-y-28">
+
+<!-- HERO -->
+<section class="grid md:grid-cols-2 gap-12 items-center reveal">
+<div>
+<p class="text-xs tracking-[0.3em] uppercase text-gray-500 mb-3">
+Aviation · Pilot Studies
+</p>
+<h1 class="text-4xl font-bold mb-3">
+MD <span class="text-blue-600">Mohon Sarwan</span>
+</h1>
+<h2 class="font-semibold mb-4">
+Aspiring Commercial Pilot
+</h2>
+<p class="text-sm leading-relaxed mb-6">
+Science graduate (GPA 5.00), official offer holder at Dublin City University
+for Aviation Management with Pilot Studies, Cambridge interview completed,
+IELTS Academic 7.5 with global exposure.
+</p>
+
+<div class="flex gap-4 mb-6 text-xl">
+<a class="icon" target="_blank" href="https://www.facebook.com/mohonhasan799"><i class="fa-brands fa-facebook"></i></a>
+<a class="icon" target="_blank" href="https://www.instagram.com/call_me_meho8/"><i class="fa-brands fa-instagram"></i></a>
+<a class="icon" target="_blank" href="https://www.threads.com/@call_me_meho8"><i class="fa-brands fa-threads"></i></a>
+<a class="icon" target="_blank" href="https://vsco.co/yourmohon/gallery"><i class="fa-solid fa-camera"></i></a>
+</div>
+
+<a target="_blank"
+href="https://drive.google.com/file/d/1sj5MRE9-VXRgqkvncOfep2AvPO1mifAJ/view?usp=sharing"
+class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full badge text-xs font-semibold shadow">
+<i class="fa-solid fa-file-lines"></i> View Resume
+</a>
+</div>
+
+<div class="flex justify-center">
+<img src="https://i.ibb.co.com/Jjf4kBx2/photo-2025-10-02-14-58-00.jpg"
+class="w-72 rounded-3xl shadow-xl border">
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="reveal">
+<h2 class="text-lg font-semibold mb-6">Education</h2>
+<div class="grid md:grid-cols-2 gap-4">
+<div class="card bg-white border rounded-2xl p-6">HSC – Adamjee Cantonment College (GPA 5.00)</div>
+<div class="card bg-white border rounded-2xl p-6">SSC – Adamjee Cantonment Public School (GPA 5.00)</div>
+<div class="card bg-white border rounded-2xl p-6">PSC – IB Curriculum (GPA 5.00)</div>
+<div class="card bg-white border rounded-2xl p-6">IELTS Academic – British Council (Band 7.5)</div>
+<div class="card bg-white border rounded-2xl p-6 md:col-span-2">
+University in Process: <strong>Dublin City University, Ireland</strong><br>
+B.Sc. in Aviation Management with Pilot Studies
+</div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="reveal">
+<h2 class="text-lg font-semibold mb-6">Experience</h2>
+<div class="space-y-4">
+<div class="card bg-white border rounded-2xl p-6">UNDP – General Member (2024–Present)</div>
+<div class="card bg-white border rounded-2xl p-6">Cyber Security Consultant – Govt. of Bangladesh</div>
+<div class="card bg-white border rounded-2xl p-6">Intern – UNICEF Bangladesh</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="reveal">
+<h2 class="text-lg font-semibold mb-6">Projects</h2>
+<div class="space-y-4">
+<div class="card bg-white border rounded-2xl p-6">
+<strong>Aviation Safety Data Analysis & Risk Prediction</strong><br>
+Python · Excel · Tableau · Google Data Studio
+</div>
+<div class="card bg-white border rounded-2xl p-6">Cyber Infrastructure Vulnerability Assessment Strategy</div>
+<div class="card bg-white border rounded-2xl p-6">Smart Microgrid Simulation – Sustainable Energy</div>
+<div class="card bg-white border rounded-2xl p-6">Edu-Tech IELTS Mobile App Concept</div>
+</div>
+</section>
+
+<!-- TRAVEL -->
+<section id="travel" class="reveal">
+<h2 class="text-lg font-semibold mb-6">International Travel</h2>
+<div class="flex flex-wrap gap-2 text-xs">
+<a target="_blank" href="https://www.google.com/search?q=Japan+country" class="badge px-3 py-1 rounded-full">Japan</a>
+<a target="_blank" href="https://www.google.com/search?q=Singapore+country" class="badge px-3 py-1 rounded-full">Singapore</a>
+<a target="_blank" href="https://www.google.com/search?q=Malaysia+country" class="badge px-3 py-1 rounded-full">Malaysia</a>
+<a target="_blank" href="https://www.google.com/search?q=Thailand+country" class="badge px-3 py-1 rounded-full">Thailand</a>
+<a target="_blank" href="https://www.google.com/search?q=India+country" class="badge px-3 py-1 rounded-full">India</a>
+<a target="_blank" href="https://www.google.com/search?q=Pakistan+country" class="badge px-3 py-1 rounded-full">Pakistan</a>
+<a target="_blank" href="https://www.google.com/search?q=Nepal+country" class="badge px-3 py-1 rounded-full">Nepal</a>
+<a target="_blank" href="https://www.google.com/search?q=Iran+country" class="badge px-3 py-1 rounded-full">Iran</a>
+<a target="_blank" href="https://www.google.com/search?q=Saudi+Arabia+country" class="badge px-3 py-1 rounded-full">Saudi Arabia</a>
+<a target="_blank" href="https://www.google.com/search?q=United+Arab+Emirates+country" class="badge px-3 py-1 rounded-full">UAE</a>
+<a target="_blank" href="https://www.google.com/search?q=Spain+country" class="badge px-3 py-1 rounded-full">Spain</a>
+<a target="_blank" href="https://www.google.com/search?q=Norway+country" class="badge px-3 py-1 rounded-full">Norway</a>
+<a target="_blank" href="https://www.google.com/search?q=Finland+country" class="badge px-3 py-1 rounded-full">Finland</a>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="reveal">
+<h2 class="text-lg font-semibold mb-6">Contact</h2>
+<div class="bg-white border rounded-2xl p-6 text-sm space-y-2">
+<p><i class="fa-solid fa-envelope mr-2"></i> mohonsarwanofficial@gmail.com</p>
+<p><i class="fa-solid fa-phone mr-2"></i> +880 1634 958575</p>
+<p><i class="fa-solid fa-location-dot mr-2"></i> Dhaka Cantonment, Bangladesh</p>
+</div>
+</section>
+
+</main>
+
+<footer class="text-center text-xs text-gray-500 pb-6">
+© <span id="year"></span> MD Mohon Sarwan
+</footer>
+
+<script>
+document.getElementById("year").innerText=new Date().getFullYear();
+const r=document.querySelectorAll(".reveal");
+window.addEventListener("scroll",()=>r.forEach(e=>{
+if(e.getBoundingClientRect().top<window.innerHeight-100)e.classList.add("active")
+}));
+</script>
+
+</body>
+</html>
